@@ -190,6 +190,55 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "boba-night",
+    name: "Boba Night",
+    tagline: "Run a bubble-tea stall. Outsell the rival next door.",
+    meta: "iOS + Android game · since Dec 2026",
+    status: "beta",
+    statusNote: "In TestFlight and Google Play internal testing; store release next",
+    summary:
+      "An idle tycoon game with a real opponent: make drinks, hire a manager, then win the street from Tiger Tea one two-minute night at a time.",
+    icon: "/portfolio/boba-night/icon.webp",
+    cover: { src: "/portfolio/boba-night/screen-street.webp", alt: "Boba Night stall and rival stall with customers in line", fit: "cover-center" },
+    screens: [
+      { src: "/portfolio/boba-night/screen-street.webp", alt: "Boba Night street screen with a full line of customers" },
+      { src: "/portfolio/boba-night/screen-drink.webp", alt: "Boba Night drink screen with tapioca pearls dropping into a cup" },
+      { src: "/portfolio/boba-night/screen-rival.webp", alt: "Tiger Tea copies the player's drink and the player picks an answer" },
+    ],
+    screensLayout: "phones",
+    links: [
+      { label: "Boba Night support", href: "/boba-night/support" },
+      { label: "Privacy Policy", href: "/boba-night/privacy-policy" },
+      { label: "Terms of Use", href: "/boba-night/terms" },
+    ],
+    facts: [
+      { eyebrow: "Districts", value: "4", label: "Each with its own rival and rules" },
+      { eyebrow: "Night", value: "2min", label: "Whoever sells more takes a spot" },
+      { eyebrow: "Forced ads", value: "0", label: "Ads play only when you ask for a reward" },
+      { eyebrow: "Price", value: "Free", label: "Optional one-time purchases, no subscription" },
+    ],
+    problem:
+      "Most idle games play themselves: numbers go up, nobody can lose, and forced ads fill the gaps. Boba Night keeps the calm of an idle game but puts someone across the street who fights back.",
+    approach: [
+      "Every night is a contest. The rival copies your best drink, hands out flyers or tries to hire your manager, and each trick has a free answer and a paid one. Ignore them and you lose the street.",
+      "Each district changes the rules: weather at the Beach, crowded trains at the Station, and orders to remember Downtown. Win the city and you can open a new one with a permanent bonus.",
+      "Automated players run full games at high speed to check the balance: playing well should win, ignoring the rival should not, and buying coins should never win a district on its own.",
+    ],
+    features: [
+      { title: "Make the drink", body: "Tea, milk, sugar and topping, then shake and serve for a tip." },
+      { title: "A manager", body: "Serves customers for you, and keeps earning while the game is closed." },
+      { title: "Rivals with tricks", body: "Tiger Tea, Crab Shack, Hasty Hare and Tea Royale each play differently." },
+      { title: "A city to win", body: "Night Market, Beach, Train Station and Downtown on one map." },
+      { title: "New cities", body: "Start again in Tokyo and beyond, faster and with tougher rivals." },
+      { title: "Fair by design", body: "Bought coins never count towards a night's score." },
+    ],
+    stack: [
+      { group: "Game", items: ["Unity 6", "C#", "URP 2D"] },
+      { group: "Money", items: ["AdMob rewarded ads", "RevenueCat"] },
+      { group: "Delivery", items: ["Unity Build Automation", "GitHub Actions", "TestFlight", "Play internal track"] },
+    ],
+  },
+  {
     slug: "calmexam",
     name: "CalmExam",
     tagline: "Exam math practice that's never wrong.",

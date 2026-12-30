@@ -5,7 +5,7 @@ import { projects } from "@/lib/portfolio";
 export const metadata: Metadata = {
   title: "Portfolio — BalkanBit",
   description:
-    "Products BalkanBit builds and runs: slashloop, Axend, Mathly and ZeroShots. Live products, a beta and a launch in the works.",
+    "Products BalkanBit builds and runs: slashloop, Axend, Mathly, Boba Night, CalmExam and ZeroShots. Live products, betas and launches in the works.",
 };
 
 export default function PortfolioIndex() {
