@@ -239,6 +239,69 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "vetonomics",
+    name: "Vetonomics",
+    tagline: "Run a vet clinic until it runs without you.",
+    meta: "iPhone game · since Dec 2026",
+    status: "beta",
+    statusNote: "In private testing on TestFlight; the App Store release comes next",
+    summary:
+      "An idle tycoon about money that works for you. Build treatment rooms, invest the profit, answer the mail, and open the next clinic once your passive income covers the bills.",
+    icon: "/portfolio/vetonomics/icon.webp",
+    cover: { src: "/portfolio/vetonomics/cover.webp", alt: "Three Vetonomics treatment rooms with a dog, cats, rabbits and a pet ambulance", fit: "cover-center" },
+    screens: [
+      { src: "/portfolio/vetonomics/screen-clinic.webp", alt: "Vetonomics clinic with an exam room, a vaccination bay and a pharmacy" },
+      { src: "/portfolio/vetonomics/screen-letter.webp", alt: "Vetonomics letter about an injured stray: treat him for free or call the shelter" },
+      { src: "/portfolio/vetonomics/screen-dream.webp", alt: "Vetonomics dream screen with a pet ambulance that is 63% built" },
+    ],
+    screensLayout: "phones",
+    links: [
+      { label: "Vetonomics support", href: "/vetonomics/support" },
+      { label: "Privacy Policy", href: "/vetonomics/privacy-policy" },
+      { label: "Terms of Use", href: "/vetonomics/terms" },
+    ],
+    facts: [
+      { eyebrow: "Calendar", value: "1 day", label: "One game month from the second clinic on; the start is faster" },
+      { eyebrow: "Career", value: "10", label: "Clinics planned, from a corner practice upwards" },
+      { eyebrow: "Mail", value: "36", label: "Letters with luck, emergencies and hard choices" },
+      { eyebrow: "Forced ads", value: "0", label: "Videos are the player's choice, for two daily bonuses" },
+    ],
+    problem:
+      "Most idle games are about one number that only goes up. Nothing ever sends you a bill, so there is nothing to decide, and after a week there is little reason to come back.",
+    approach: [
+      "Every room in Vetonomics earns money and costs money: wages, medicine and insurance come off each payday. Investments have no bills at all. A clinic is free when what it earns without you covers what it costs.",
+      "Letters keep the plan honest. A pipe bursts, a food brand sells its route, a stray turns up with a hurt paw. Each answer shows its price and what it does to your reputation before you choose.",
+      "A career is built to last months. We tune it with a simulator that plays whole careers with the real game rules, so buying time speeds things up but is never the only way to win.",
+    ],
+    features: [
+      { title: "Treatment rooms", body: "Exam room, vaccinations, pharmacy and more. Each one earns well and brings its own bills." },
+      { title: "Investments", body: "Vending machines, memberships and pet food subscriptions that pay you with no bills attached." },
+      { title: "Letters", body: "Opportunities, emergencies and dilemmas, with the cost of every answer shown up front." },
+      { title: "Clear books", body: "Income you work for, income that works for you, and every bill, on one page." },
+      { title: "Partner vets", body: "Hand a room to a partner and its income keeps coming without you." },
+      { title: "A dream to finish", body: "Every clinic saves up for something bigger. The first one is a pet ambulance." },
+    ],
+    extra: {
+      eyebrow: "Business model",
+      title: "Free to play, and fair about it",
+      body: [
+        "The game is free. Players in a hurry can buy skipped months, and everyone else can play the whole career without paying.",
+        "Videos are offered, never forced: one can double the profit made while you were away, another can swap a bad letter. The game doesn't ask to track anyone.",
+      ],
+      bullets: [
+        "No subscriptions, no loot boxes and no second currency",
+        "No account: progress stays on the iPhone and in the player's own iCloud",
+        "Skipped months never contain emergencies",
+      ],
+    },
+    stack: [
+      { group: "Game", items: ["Unity 6", "C#", "UI Toolkit", "iCloud"] },
+      { group: "Shop and videos", items: ["RevenueCat", "Unity LevelPlay"] },
+      { group: "Delivery", items: ["GitHub Actions", "Unity Build Automation", "TestFlight", "Economy simulator"] },
+      { group: "Art credits", items: ["Fluent Emoji by Microsoft (MIT)", "Kenney (CC0)"] },
+    ],
+  },
+  {
     slug: "calmexam",
     name: "CalmExam",
     tagline: "Exam math practice that's never wrong.",

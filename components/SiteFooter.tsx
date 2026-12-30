@@ -86,6 +86,16 @@ export function SiteFooter() {
                       Boba Night Terms of Use
                     </Link>
                   </p>
+                  <p>
+                    <Link href="/vetonomics/privacy-policy" className="hover:text-accent transition-colors">
+                      Vetonomics Privacy Policy
+                    </Link>
+                  </p>
+                  <p>
+                    <Link href="/vetonomics/terms" className="hover:text-accent transition-colors">
+                      Vetonomics Terms of Use
+                    </Link>
+                  </p>
                 </div>
               </div>
             </div>
