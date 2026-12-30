@@ -76,6 +76,16 @@ export function SiteFooter() {
                       Mathly Terms of Use
                     </Link>
                   </p>
+                  <p>
+                    <Link href="/boba-night/privacy-policy" className="hover:text-accent transition-colors">
+                      Boba Night Privacy Policy
+                    </Link>
+                  </p>
+                  <p>
+                    <Link href="/boba-night/terms" className="hover:text-accent transition-colors">
+                      Boba Night Terms of Use
+                    </Link>
+                  </p>
                 </div>
               </div>
             </div>
