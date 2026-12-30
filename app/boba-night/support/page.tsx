@@ -69,10 +69,9 @@ export default function BobaNightSupport() {
           connection and try again later. The 2x boost can be used six times a day.
         </p>
         <p>
-          <Strong>Changing your ad choices.</Strong>{" "}Where the law requires it, you will find{" "}
-          <em>Privacy choices</em>{" "}in the Shop. The{" "}
-          <TextLink href="/boba-night/privacy-policy">Privacy Policy</TextLink>{" "}lists the settings on your
-          phone.
+          <Strong>Ads and your data.</Strong>{" "}Ads are never personalized. The{" "}
+          <TextLink href="/boba-night/privacy-policy">Privacy Policy</TextLink>{" "}says what Unity
+          receives and which settings your phone has.
         </p>
       </Section>
 

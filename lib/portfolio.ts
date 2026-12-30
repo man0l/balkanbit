@@ -234,7 +234,7 @@ export const projects: Project[] = [
     ],
     stack: [
       { group: "Game", items: ["Unity 6", "C#", "URP 2D"] },
-      { group: "Money", items: ["AdMob rewarded ads", "RevenueCat"] },
+      { group: "Money", items: ["Unity Ads rewarded ads", "RevenueCat"] },
       { group: "Delivery", items: ["Unity Build Automation", "GitHub Actions", "TestFlight", "Play internal track"] },
     ],
   },
