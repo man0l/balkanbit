@@ -20,8 +20,9 @@ export default function BobaNightPrivacyPolicy() {
           <li>Boba Night has no accounts. We never ask for your name, email address or phone number.</li>
           <li>Your game progress stays on your device.</li>
           <li>
-            Ads are optional: one plays only when you tap to watch it for a reward. Google AdMob
-            provides them and receives device and ad data to do so.
+            Ads are optional: one plays only when you tap to watch it for a reward. Unity provides
+            them and receives device and ad data to do so. We do not track you across other apps, and
+            ads are not personalized.
           </li>
           <li>
             Purchases go through Apple or Google. We receive a record of what was bought, never your
@@ -53,10 +54,11 @@ export default function BobaNightPrivacyPolicy() {
             device and is not sent to us. If you back up your device, the backup may include it.
           </li>
           <li>
-            <Strong>Advertising data</Strong>{" "}— to offer and show ads, Google AdMob collects your IP
-            address (which can indicate your approximate location), your device&rsquo;s advertising
-            identifier where you and your device allow it, device and app information, how you
-            interact with ads, and diagnostic information.
+            <Strong>Advertising data</Strong>{" "}— to offer and show ads, Unity LevelPlay and Unity Ads
+            collect your IP address (which can indicate your approximate location), user and device
+            identifiers, device and app information, how you interact with ads, and performance and
+            diagnostic information. On Android this can include your device&rsquo;s advertising ID
+            unless you have deleted it.
           </li>
           <li>
             <Strong>Purchase data</Strong>{" "}— our purchase provider, RevenueCat, creates a random
@@ -84,19 +86,18 @@ export default function BobaNightPrivacyPolicy() {
         <p>
           Ads never interrupt play. You see one only if you tap an offer, such as doubling the coins
           you earned while away. An ad is loaded in the background beforehand so that it is ready,
-          which means Google may receive the advertising data above even if you never watch one.
+          which means Unity may receive the advertising data above even if you never watch one. This
+          starts only after you hire your first manager, and never if you own <em>Skip all ads</em>.
         </p>
         <List>
           <li>
-            <Strong>Europe, the UK and other places that require it</Strong>{" "}— before requesting ads,
-            the Game shows Google&rsquo;s consent form when your choice is needed. You can change
-            your answer later in <em>Shop → Privacy choices</em>, which appears where this applies.
-            If you refuse, ads may be less relevant or not available.
+            <Strong>No personalized ads</Strong>{" "}— before the ad system starts, the Game tells it that
+            you have not agreed to personalized ads and that your data must not be sold or shared.
+            This applies everywhere, so there is no consent form to fill in.
           </li>
           <li>
-            <Strong>iPhone</Strong>{" "}— the Game may use your advertising identifier only if you allow
-            tracking when iOS asks. You can change this in{" "}
-            <em>Settings → Privacy &amp; Security → Tracking</em>.
+            <Strong>iPhone</Strong>{" "}— the Game does not ask to track you, so iOS does not give Unity
+            your advertising identifier.
           </li>
           <li>
             <Strong>Android</Strong>{" "}— you can delete or reset your advertising ID in your
@@ -104,9 +105,9 @@ export default function BobaNightPrivacyPolicy() {
           </li>
         </List>
         <p>
-          The Game plays the same whatever you choose. Google explains how it uses this data in{" "}
-          <TextLink href="https://policies.google.com/technologies/partner-sites">
-            How Google uses information from sites or apps that use our services
+          Unity lists what its ads collect in{" "}
+          <TextLink href="https://docs.unity.com/en-us/grow/ads/privacy/apple-privacy-survey">
+            its privacy survey for Unity Ads
           </TextLink>
           .
         </p>
@@ -119,13 +120,13 @@ export default function BobaNightPrivacyPolicy() {
             restoring what you buy.
           </li>
           <li>
-            <Strong>Your consent (Art. 6(1)(a) GDPR)</Strong>{" "}— storing or reading advertising
-            identifiers on your device and showing personalized ads, where consent is required. You
-            can withdraw it at any time.
+            <Strong>Your consent (Art. 6(1)(a) GDPR)</Strong>{" "}— where the law requires it for
+            something the Game does. We do not ask for consent to personalized ads, because we do not
+            show them.
           </li>
           <li>
             <Strong>Our legitimate interests (Art. 6(1)(f) GDPR)</Strong>{" "}— keeping the Game working,
-            preventing purchase and ad fraud, and answering your messages.
+            offering optional ads that are not personalized, preventing purchase and ad fraud, and answering your messages.
           </li>
           <li>
             <Strong>Legal obligation (Art. 6(1)(c) GDPR)</Strong>{" "}— keeping records that tax and
@@ -137,11 +138,6 @@ export default function BobaNightPrivacyPolicy() {
       <Section title="6. Who receives it">
         <List>
           <li>
-            <Strong>Google (AdMob)</Strong>{" "}— advertising, consent forms and ad measurement. Google
-            and its advertising partners also use this data under{" "}
-            <TextLink href="https://policies.google.com/privacy">Google&rsquo;s privacy policy</TextLink>.
-          </li>
-          <li>
             <Strong>RevenueCat, Inc.</Strong>{" "}— checking and recording purchases, under{" "}
             <TextLink href="https://www.revenuecat.com/privacy">RevenueCat&rsquo;s privacy policy</TextLink>.
           </li>
@@ -150,14 +146,17 @@ export default function BobaNightPrivacyPolicy() {
             their own privacy policies.
           </li>
           <li>
-            <Strong>Unity Technologies</Strong>{" "}— the game engine, under{" "}
-            <TextLink href="https://unity.com/legal/privacy-policy">Unity&rsquo;s privacy policy</TextLink>.
+            <Strong>Unity Technologies</Strong>{" "}— the game engine, and optional ads through Unity
+            LevelPlay and Unity Ads, including ad measurement and fraud prevention, under{" "}
+            <TextLink href="https://unity.com/legal/game-player-and-app-user-privacy-policy">
+              Unity&rsquo;s privacy policy for players
+            </TextLink>
+            .
           </li>
         </List>
         <p>
-          We do not sell your data for money. Some US state laws treat sharing data for personalized
-          advertising as a &ldquo;sale&rdquo; or &ldquo;sharing&rdquo;. You can limit it with the
-          device settings in section 4 or by emailing us.
+          We do not sell your data, and we tell Unity not to sell it or share it for personalized
+          advertising.
         </p>
         <p>
           These companies may process data outside the European Economic Area, including in the
@@ -177,7 +176,7 @@ export default function BobaNightPrivacyPolicy() {
             as Bulgarian tax and accounting law requires, up to 10 years.
           </li>
           <li>
-            <Strong>Advertising data</Strong>{" "}— for the periods set out in Google&rsquo;s privacy
+            <Strong>Advertising data</Strong>{" "}— for the periods set out in Unity&rsquo;s privacy
             policy. We see only reports about ads, not about you.
           </li>
           <li>
