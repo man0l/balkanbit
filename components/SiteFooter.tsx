@@ -96,6 +96,16 @@ export function SiteFooter() {
                       Vetonomics Terms of Use
                     </Link>
                   </p>
+                  <p>
+                    <Link href="/purrmit/privacy-policy" className="hover:text-accent transition-colors">
+                      Purrmit Privacy Policy
+                    </Link>
+                  </p>
+                  <p>
+                    <Link href="/purrmit/terms" className="hover:text-accent transition-colors">
+                      Purrmit Terms of Use
+                    </Link>
+                  </p>
                 </div>
               </div>
             </div>
